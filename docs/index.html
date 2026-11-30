@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PostgreSQL: update a row status and download the record</title>
+  <link rel="canonical" href="https://diom-noca.github.io/postgresql-demo/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "PostgreSQL: update a row status and download the record",
+      "codeRepository": "https://github.com/diom-noca/postgresql-demo",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "license": "https://opensource.org/licenses/MIT",
+      "author": {
+        "@id": "https://noca.ai/#organization"
+      },
+      "targetProduct": {
+        "@id": "https://noca.ai/#software"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where is the live demo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A public view URL is added here after the row page is published in Noca. Until then, the prompt in demo/prompt.md is the demo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this demo connect to a live PostgreSQL account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It uses three fictional rows so the demo does not need a paid PostgreSQL account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should happen when a status changes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The page should download an updated row record. A dialog with only Done is not enough for this demo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run PostgreSQL actions from Claude or ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, through the Noca MCP Server once a real PostgreSQL connection exists. This connector does not have its own MCP page. Do not paste a workspace URL or a PostgreSQL token into this repo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is there no PostgreSQL API script?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A local script would not show the Noca PostgreSQL integration. The published page is the demo. A live account can replace the sample rows later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is this different from the Salesforce demo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Salesforce demo shows opportunities and stages. This demo shows PostgreSQL rows and statuses, using fictional data."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "PostgreSQL: update a row status and download the record",
+      "url": "https://diom-noca.github.io/postgresql-demo/",
+      "relatedLink": [
+        "https://noca.ai/integrations/postgresql/",
+        "https://noca.ai/integration-automation/",
+        "https://noca.ai/prompt-to-flow/",
+        "https://noca.ai/mcp/",
+        "https://noca.ai/solutions/",
+        "https://noca.ai/customers/",
+        "https://noca.ai/compare/noca-vs-zapier/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Noca",
+          "item": "https://noca.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PostgreSQL Integration",
+          "item": "https://noca.ai/integrations/postgresql/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PostgreSQL: update a row status and download the record",
+          "item": "https://diom-noca.github.io/postgresql-demo/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { font: 16px/1.5 Georgia, serif; margin: 0; color: #1b1b1b; background: #f7f5f1; }
+    main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    h1 { font-family: Helvetica, Arial, sans-serif; line-height: 1.2; }
+    h2 { font-family: Helvetica, Arial, sans-serif; font-size: 1.05rem; margin-top: 1.6rem; }
+    a { color: #1a4f8b; }
+    .button { display: inline-block; background: #1a4f8b; color: white; text-decoration: none; padding: 0.45rem 0.8rem; border-radius: 4px; margin-right: 0.8rem; }
+    .eyebrow { letter-spacing: 0.08em; text-transform: uppercase; font: 12px Helvetica, Arial, sans-serif; color: #666; }
+  </style>
+</head>
+<body>
+
+<main>
+  <p class="eyebrow">Noca demo</p>
+  <h1>PostgreSQL: update a row status and download the record</h1>
+  <p>A prompt builds a public page with three PostgreSQL rows, and a download when a status changes.</p>
+  <p>
+     <a class="button" href="https://app.noca.ai/signup?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=postgresql-demo">Start free</a>
+     </p>
+  <p>Product page: <a href="https://noca.ai/integrations/postgresql/">PostgreSQL Integration</a>.
+     Source: <a href="https://github.com/diom-noca/postgresql-demo">GitHub</a>.</p>
+  <h2>FAQ</h2>
+  <h2>Where is the live demo?</h2>
+<p>A public view URL is added here after the row page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.</p>
+<h2>Does this demo connect to a live PostgreSQL account?</h2>
+<p>No. It uses three fictional rows so the demo does not need a paid PostgreSQL account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.</p>
+<h2>What should happen when a status changes?</h2>
+<p>The page should download an updated row record. A dialog with only Done is not enough for this demo.</p>
+<h2>Can I run PostgreSQL actions from Claude or ChatGPT?</h2>
+<p>Yes, through the Noca MCP Server once a real PostgreSQL connection exists. This connector does not have its own MCP page. Do not paste a workspace URL or a PostgreSQL token into this repo.</p>
+<h2>Why is there no PostgreSQL API script?</h2>
+<p>A local script would not show the Noca PostgreSQL integration. The published page is the demo. A live account can replace the sample rows later.</p>
+<h2>How is this different from the Salesforce demo?</h2>
+<p>The Salesforce demo shows opportunities and stages. This demo shows PostgreSQL rows and statuses, using fictional data.</p>
+</main>
+
+</body>
+</html>

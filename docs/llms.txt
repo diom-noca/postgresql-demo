@@ -1,0 +1,7 @@
+# PostgreSQL: update a row status and download the record
+
+A prompt builds a public page with three PostgreSQL rows, and a download when a status changes.
+
+Product: https://noca.ai/integrations/postgresql/
+Source: https://github.com/diom-noca/postgresql-demo
+Organization: https://noca.ai/llms.txt

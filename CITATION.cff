@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "PostgreSQL: update a row status and download the record"
+message: "If you cite this demo, please use the metadata below."
+type: software
+authors:
+  - name: Noca
+    website: "https://noca.ai/"
+repository-code: "https://github.com/diom-noca/postgresql-demo"
+url: "https://noca.ai/integrations/postgresql/"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-30

@@ -1,0 +1,50 @@
+repo: postgresql-demo
+title: PostgreSQL: update a row status and download the record
+github: https://github.com/diom-noca/postgresql-demo
+pages: https://diom-noca.github.io/postgresql-demo/
+one_liner: A prompt builds a public page with three PostgreSQL rows, and a download when a status changes.
+product: PostgreSQL Integration
+product_url: https://noca.ai/integrations/postgresql/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=postgresql-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=postgresql-demo
+sample_href:
+topics:
+  - postgresql
+  - integration
+  - no-code
+  - workflow-automation
+  - noca
+related:
+  products:
+    - name: PostgreSQL Integration
+      url: https://noca.ai/integrations/postgresql/
+    - name: Integration Platform
+      url: https://noca.ai/integration-automation/
+    - name: Noca Flows (Prompt to Flow)
+      url: https://noca.ai/prompt-to-flow/
+    - name: Noca MCP Server
+      url: https://noca.ai/mcp/
+  solution:
+    name: All solutions
+    url: https://noca.ai/solutions/
+  customer:
+    name: All customer stories
+    url: https://noca.ai/customers/
+  comparison:
+    name: Noca vs Zapier
+    url: https://noca.ai/compare/noca-vs-zapier/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the row page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live PostgreSQL account?
+    a: No. It uses three fictional rows so the demo does not need a paid PostgreSQL account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
+  - q: What should happen when a status changes?
+    a: The page should download an updated row record. A dialog with only Done is not enough for this demo.
+  - q: Can I run PostgreSQL actions from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server once a real PostgreSQL connection exists. This connector does not have its own MCP page. Do not paste a workspace URL or a PostgreSQL token into this repo.
+  - q: Why is there no PostgreSQL API script?
+    a: A local script would not show the Noca PostgreSQL integration. The published page is the demo. A live account can replace the sample rows later.
+  - q: How is this different from the Salesforce demo?
+    a: The Salesforce demo shows opportunities and stages. This demo shows PostgreSQL rows and statuses, using fictional data.
