@@ -1,1 +1,1 @@
-Create a public page that shows a PostgreSQL row list. Prefill three fictional rows for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live PostgreSQL account. No login.
+Create a public page that looks like a database table named vendor_intake. Show columns company, status, and owner, with three rows for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads the row. Do not connect a live PostgreSQL database. No login.
