@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/postgresql-demo/
 one_liner: A prompt builds a public page with three PostgreSQL rows, and a download when a status changes.
 product: PostgreSQL Integration
 product_url: https://noca.ai/integrations/postgresql/
-demo_url:
+demo_url: https://app.noca.ai/s/MEZFqnP
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=postgresql-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=postgresql-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the row page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live PostgreSQL demo at https://app.noca.ai/s/MEZFqnP. It shows fictional rows and does not connect to a live PostgreSQL database.
   - q: Does this demo connect to a live PostgreSQL account?
     a: No. It uses three fictional rows so the demo does not need a paid PostgreSQL account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
